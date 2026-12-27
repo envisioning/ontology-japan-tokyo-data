@@ -7193,6 +7193,135 @@
         }
       ]
     },
+    "tech:earthquake-early-warning-system-eew-j-alert-6736e290-66ff-4411-ac59-da00b8965f99": {
+      "level": 9,
+      "explainer": "earthquake-early-warning-system-eew-j-alert",
+      "explainer_text": {
+        "headline": "The first P-waves are used to estimate a quake and send an alert ahead of the shaking.",
+        "caption": "The seconds gained let Shinkansen trains brake, factory lines halt and hospital staff get an alert."
+      },
+      "description": [
+        "Japan's Meteorological Agency operates the world's most sophisticated earthquake early warning system, utilizing 4,235 seismometers and over 1,100 seismic intensity meters. The system detects initial P-waves, predicts magnitude and location, and broadcasts alerts within seconds to 127 million people via multiple channels, including the J-Alert satellite network. This enables automatic responses such as braking Shinkansen trains, halting factory lines, and alerting hospital staff.",
+        "The system's development, spurred by major earthquakes like Kobe (1995) and Tohoku (2011), has led to significant investment in seismic infrastructure and continuous improvements. It now integrates ocean-floor sensors, AI-enhanced prediction algorithms, and real-time intensity estimation. The 2024 Noto earthquake demonstrated its life-saving capabilities with timely warnings.",
+        "This proven technology is being exported globally, with countries like Mexico, Turkey, and Taiwan adopting Japanese EEW methodologies or components. The underlying engineering, involving real-time data fusion from extensive sensor networks, sub-second decision algorithms, and mass notification infrastructure, represents a significant systems integration achievement that is increasingly valuable in an era of climate-driven disaster intensification."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1868",
+          "event": "Dr J.D. Cooper proposed a mechanical alarm that would ring a bell in San Francisco when a damaging earth wave arrived, signalled ahead of the shaking.",
+          "confidence": "high",
+          "source": {
+            "url": "https://spectrum.ieee.org/a-brief-history-of-earthquake-warnings",
+            "title": "A Brief History of Earthquake Warnings"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1988",
+          "event": "UrEDAS, a P-wave based urgent earthquake detection and alarm system for Shinkansen trains, was in practical use on Japanese railways; a 1996 paper dates practical use from 1988.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.jstage.jst.go.jp/article/jscej1984/1996/531/1996_531_1/_article/-char/en",
+            "title": "Doboku Gakkai Ronbunshu (Nakamura, 1996 UrEDAS paper)"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2007-10-01",
+          "event": "JMA began nationwide general provision of EEW; NHK and commercial broadcasts and J-Alert transmission started the same day. The law was revised on 2007-12-01 to provide EEW as official warnings.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.jma.go.jp/jma/kishou/know/jishin/eew/shiryo/enkaku.html",
+            "title": "緊急地震速報の沿革"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2010-08",
+          "event": "EEW reached users through all major mobile carriers (NTT DoCoMo 2007-12, au 2008-03, SoftBank 2010-08) as well as broadcasters and J-Alert, and JMA kept extending the system.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.jma.go.jp/jma/kishou/know/jishin/eew/shiryo/enkaku.html",
+            "title": "緊急地震速報の沿革"
+          }
+        }
+      ]
+    },
+    "tech:perovskite-silicon-tandem-solar-cells-7d666cce-d51f-4165-ad20-1ebe149404a1": {
+      "level": 8,
+      "explainer": "perovskite-silicon-tandem-solar-cells",
+      "explainer_text": {
+        "headline": "A perovskite layer added to silicon lets one cell capture a broader spectrum of sunlight.",
+        "caption": "Lab efficiencies have passed 33%, but perovskite still degrades with moisture, heat and UV exposure."
+      },
+      "description": [
+        "Perovskite-silicon tandem solar cells combine the strengths of both materials to achieve higher efficiencies than single-junction cells. As of mid-2026, laboratory efficiencies for these tandem cells have surpassed 35%, significantly outperforming the best commercially available silicon panels. Companies like Trinasolar and LONGi have reported certified cell efficiencies exceeding 32% and 35% respectively.",
+        "Despite these impressive cell-level achievements, the primary hurdle for widespread commercial adoption remains the long-term durability of perovskite materials. Perovskites are currently more susceptible to degradation from moisture, heat, and UV exposure compared to silicon. Addressing this stability challenge is critical for realizing the commercial potential of these advanced solar technologies. Korea has allocated significant R&D funding and set a target for 28%-efficient commercial modules by 2030, indicating a strong national interest in this technology."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "2009",
+          "event": "Kojima, Teshima, Shirai and Miyasaka report organometal halide perovskites (MAPbI3, MAPbBr3) as light absorbers in photovoltaic cells, the principle the perovskite top cell rests on.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://materials.hybrid3.duke.edu/materials/reference/25",
+            "title": "Organometal Halide Perovskites as Visible-Light Sensitizers for Photovoltaic Cells (reference record)"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2014-06",
+          "event": "Oxford PV is reported to investigate pairing perovskites with conventional silicon cells as a tandem to raise their output, before any perovskite/silicon tandem experiment was published.",
+          "confidence": "low",
+          "source": {
+            "url": "https://spectrum.ieee.org/green-tech/solar/perovskite-is-the-new-black-in-the-solar-world",
+            "title": "Perovskite Is the New Black in the Solar World"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2014-11-17",
+          "event": "EPFL and CSEM report a four-terminal tandem of a CH3NH3PbI3 top cell on a crystalline silicon heterojunction bottom cell at 13.4%, a gain over the single-junction perovskite reference.",
+          "confidence": "high",
+          "source": {
+            "url": "https://infoscience.epfl.ch/record/205419?ln=en",
+            "title": "Organic-inorganic halide perovskite/crystalline silicon four-terminal tandem solar cells"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2015-03",
+          "event": "MIT and Stanford integrate perovskite and silicon sub-cells in one monolithic 2-terminal 1 cm2 device through a silicon tunnel junction, at a stable 13.7%.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://dspace.mit.edu/handle/1721.1/96207",
+            "title": "A 2-terminal perovskite/silicon multijunction solar cell enabled by a silicon tunnel junction"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2020-09-14",
+          "event": "KAUST tests monolithic perovskite/silicon tandem cells outdoors in a hot, sunny climate and reports how field temperature shifts the optimal bandgap (Nature Energy).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.eurekalert.org/news-releases/774478",
+            "title": "KAUST news release on outdoor performance of perovskite/silicon tandem solar cells"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2024-09-05",
+          "event": "Oxford PV ships its first commercial 72-cell, 24.5% perovskite-silicon tandem modules to an unnamed US customer for a utility-scale installation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://oxfordpv.com/news/20-more-powerful-tandem-solar-panels-enter-commercial-use-first-time-us",
+            "title": "20% more powerful tandem solar panels enter commercial use for the first time in the US"
+          }
+        }
+      ]
+    },
     "tech:ai-native-command-control-57ffa19a-8559-4049-b747-7d3a85003bca": {
       "level": 6,
       "explainer": "ai-native-command-control",
@@ -7234,6 +7363,73 @@
             "url": "https://www.defensenews.com/artificial-intelligence/2020/09/25/the-army-just-conducted-a-massive-test-of-its-battlefield-artificial-intelligence-in-the-desert/",
             "title": "The Army just conducted a massive test of its battlefield artificial intelligence in the desert"
           }
+        }
+      ]
+    },
+    "tech:counter-swarm-and-counter-autonomy-2a40c6ac-0ac2-42b7-bc6d-2f61553643ec": {
+      "level": 8,
+      "explainer": "counter-swarm-and-counter-autonomy",
+      "explainer_text": {
+        "headline": "Counter-swarm systems fuse several sensors, pick out the threats, then send interceptors after them.",
+        "caption": "A response matched to each threat, such as net capture, helps limit collateral damage and spare authorized drones."
+      },
+      "description": [
+        "Counter-swarm and counter-autonomy technologies address the challenge of coordinated drone swarms and autonomous threats overwhelming traditional defenses. These systems employ multi-layered defense strategies, combining interceptor drones with payloads like kinetic projectiles, net capture, EMP, or directed energy weapons. Crucially, they utilize AI-driven behavioral fingerprinting to analyze flight patterns and communication signatures, distinguishing threats from authorized systems and predicting swarm behaviors for optimal interception.",
+        "The strategic imperative stems from adversaries exploiting economic asymmetry with low-cost drone swarms. These technologies protect high-value assets and critical infrastructure from coordinated attacks. Multi-sensor fusion (radar, optical, acoustic, RF) enables precise threat profiling and proportional responses, minimizing collateral damage. Challenges remain in attribution and rules of engagement in mixed airspace.",
+        "Early implementations are protecting military installations and naval vessels. Future iterations will feature real-time adaptation to novel swarm behaviors and potentially defensive swarms engaging hostile formations. Integration into broader air defense networks is a significant shift, with ongoing innovation driven by the accelerating arms race between swarm tactics and counter-swarm technologies."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "2013",
+          "event": "Raytheon tested a long-range diesel-powered high-power microwave cannon (later called Phaser) said to be capable of taking out drone swarms in milliseconds.",
+          "confidence": "low",
+          "source": {
+            "url": "https://spectrum.ieee.org/raytheon-sets-phasers-to-drone-destruction-with-directed-energy-weapon-test",
+            "title": "Raytheon Sets Phasers to Drone Destruction With Directed Energy Weapon Test"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2017-12",
+          "event": "Raytheon's Phaser high-power microwave engaged multiple UAV swarms and downed 33 drones, two and three at a time, at the US Army Maneuver Fires Integrated Experiment, Fort Sill.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://gpsworld.com/high-power-microwaves-and-lasers-defeat-drones-in-u-s-army-exercise/",
+            "title": "High-power microwaves and lasers defeat drones in U.S. Army exercise"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2020",
+          "event": "Raytheon's LIDS (KuRFS radar plus Coyote interceptors) began operating with the US Army in the CENTCOM area; Coyote Block 2 is described as defeating single drones and swarms.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.rtx.com/raytheon/news/2024/02/08/meet-lids-a-sure-shot-against-drones",
+            "title": "Meet the US Army's LIDS: A sure shot against drones"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2023-04-19",
+          "event": "US Army awarded Raytheon a $237M contract for KuRFS radars and Coyote effectors (fixed-site and mobile LIDS) for CENTCOM operations; Coyote Block 2 is stated to defeat single drones and swarms.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.prnewswire.com/news-releases/raytheon-technologies-awarded-237-million-counter-uas-contract-301800887.html",
+            "title": "Raytheon Technologies awarded $237 million counter-UAS contract"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "As aerial threats grow more diverse and sophisticated, AI has emerged as the backbone of modern military defense systems.",
+          "verdict": null,
+          "about": {
+            "title": "AI as a Shield",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-048"
         }
       ]
     },
@@ -7304,57 +7500,47 @@
         }
       ]
     },
-    "tech:earthquake-early-warning-system-eew-j-alert-6736e290-66ff-4411-ac59-da00b8965f99": {
-      "level": 9,
-      "explainer": "earthquake-early-warning-system-eew-j-alert",
+    "tech:autonomous-tunnel-boring-underground-construction-3bfad5cc-0bf6-4a2b-af8e-e3df00d6535a": {
+      "level": 8,
+      "explainer": "autonomous-tunnel-boring-underground-construction",
       "explainer_text": {
-        "headline": "The first P-waves are used to estimate a quake and send an alert ahead of the shaking.",
-        "caption": "The seconds gained let Shinkansen trains brake, factory lines halt and hospital staff get an alert."
+        "headline": "Sensors and machine learning let a boring machine adjust its own steering and cutting speed.",
+        "caption": "Millimetre-level steering reduces the risk of ground settlement that can damage structures above."
       },
       "description": [
-        "Japan's Meteorological Agency operates the world's most sophisticated earthquake early warning system, utilizing 4,235 seismometers and over 1,100 seismic intensity meters. The system detects initial P-waves, predicts magnitude and location, and broadcasts alerts within seconds to 127 million people via multiple channels, including the J-Alert satellite network. This enables automatic responses such as braking Shinkansen trains, halting factory lines, and alerting hospital staff.",
-        "The system's development, spurred by major earthquakes like Kobe (1995) and Tohoku (2011), has led to significant investment in seismic infrastructure and continuous improvements. It now integrates ocean-floor sensors, AI-enhanced prediction algorithms, and real-time intensity estimation. The 2024 Noto earthquake demonstrated its life-saving capabilities with timely warnings.",
-        "This proven technology is being exported globally, with countries like Mexico, Turkey, and Taiwan adopting Japanese EEW methodologies or components. The underlying engineering, involving real-time data fusion from extensive sensor networks, sub-second decision algorithms, and mass notification infrastructure, represents a significant systems integration achievement that is increasingly valuable in an era of climate-driven disaster intensification."
+        "Traditional tunnel boring machines (TBMs) require significant operator input for navigation and ground condition assessment. Autonomous tunnel boring integrates artificial intelligence, real-time sensor networks, and advanced control systems to enable TBMs and micro-tunneling rigs to operate with minimal human intervention. Sensors continuously monitor ground conditions, vibrations, hydraulic pressures, and positioning data. This information feeds machine learning algorithms that predict geological strata, optimize cutting speeds, and refine steering adjustments, achieving millimeter-level precision.",
+        "The primary benefit of autonomous systems in underground construction is enhanced steering accuracy. This precision significantly reduces the risk of ground settlement, which can cause damage to overlying structures. Furthermore, AI can proactively detect impending geological changes ahead of the cutting face, allowing for adaptive adjustments and leading to more predictable construction schedules. Automation also enhances safety by removing human operators from the immediate vicinity of the tunnel face.",
+        "As of early 2026, autonomous TBM technology has seen deployment in major infrastructure projects, particularly in Asian metro construction. The ongoing convergence of this technology with digital twins for real-time monitoring and predictive maintenance frameworks suggests a trajectory towards increasingly automated underground construction processes."
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "1868",
-          "event": "Dr J.D. Cooper proposed a mechanical alarm that would ring a bell in San Francisco when a damaging earth wave arrived, signalled ahead of the shaking.",
-          "confidence": "high",
+          "level": 6,
+          "reached_on": "1988-06",
+          "event": "Hazama-gumi presented SDACS, a shield driving automatic control system with direction control and face control, already introduced into a number of projects.",
+          "confidence": "medium",
           "source": {
-            "url": "https://spectrum.ieee.org/a-brief-history-of-earthquake-warnings",
-            "title": "A Brief History of Earthquake Warnings"
+            "url": "https://www.iaarc.org/publications/proceedings_of_the_5th_isarc/tunneling_by_robot_shield_driving_automatic_control_system.html",
+            "title": "Tunneling by Robot Shield Driving Automatic Control System (5th ISARC, 1988)"
           }
         },
         {
           "level": 7,
-          "reached_on": "1988",
-          "event": "UrEDAS, a P-wave based urgent earthquake detection and alarm system for Shinkansen trains, was in practical use on Japanese railways; a 1996 paper dates practical use from 1988.",
+          "reached_on": "1995-10",
+          "event": "An automatic direction control system for a Komatsu TG540 TBM has run on the Tsukui headrace tunnel since October 1995.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.jstage.jst.go.jp/article/jscej1984/1996/531/1996_531_1/_article/-char/en",
-            "title": "Doboku Gakkai Ronbunshu (Nakamura, 1996 UrEDAS paper)"
+            "url": "https://www.iaarc.org/publications/proceedings_of_the_13th_isarc/development_of_an_automatic_direction_control_system_for_tbm.html",
+            "title": "Development of an automatic direction control system for TBM (13th ISARC, 1996)"
           }
         },
         {
           "level": 8,
-          "reached_on": "2007-10-01",
-          "event": "JMA began nationwide general provision of EEW; NHK and commercial broadcasts and J-Alert transmission started the same day. The law was revised on 2007-12-01 to provide EEW as official warnings.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.jma.go.jp/jma/kishou/know/jishin/eew/shiryo/enkaku.html",
-            "title": "緊急地震速報の沿革"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2010-08",
-          "event": "EEW reached users through all major mobile carriers (NTT DoCoMo 2007-12, au 2008-03, SoftBank 2010-08) as well as broadcasters and J-Alert, and JMA kept extending the system.",
+          "reached_on": "2026-05",
+          "event": "Robbins and Gamuda Technologies signed a deal. Robbins will adopt and deploy Gamuda's A-TBM autonomous TBM technology on non-Gamuda projects. The system already runs on two TBMs on Sydney Metro West.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.jma.go.jp/jma/kishou/know/jishin/eew/shiryo/enkaku.html",
-            "title": "緊急地震速報の沿革"
+            "url": "https://www.thestar.com.my/starpicks/2026/08/22/exporting-malaysian-expertise-one-tunnel-at-a-time",
+            "title": "Exporting Malaysian expertise, one tunnel at a time"
           }
         }
       ]
@@ -7558,192 +7744,6 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-303"
-        }
-      ]
-    },
-    "tech:counter-swarm-and-counter-autonomy-2a40c6ac-0ac2-42b7-bc6d-2f61553643ec": {
-      "level": 8,
-      "explainer": "counter-swarm-and-counter-autonomy",
-      "explainer_text": {
-        "headline": "Counter-swarm systems fuse several sensors, pick out the threats, then send interceptors after them.",
-        "caption": "A response matched to each threat, such as net capture, helps limit collateral damage and spare authorized drones."
-      },
-      "description": [
-        "Counter-swarm and counter-autonomy technologies address the challenge of coordinated drone swarms and autonomous threats overwhelming traditional defenses. These systems employ multi-layered defense strategies, combining interceptor drones with payloads like kinetic projectiles, net capture, EMP, or directed energy weapons. Crucially, they utilize AI-driven behavioral fingerprinting to analyze flight patterns and communication signatures, distinguishing threats from authorized systems and predicting swarm behaviors for optimal interception.",
-        "The strategic imperative stems from adversaries exploiting economic asymmetry with low-cost drone swarms. These technologies protect high-value assets and critical infrastructure from coordinated attacks. Multi-sensor fusion (radar, optical, acoustic, RF) enables precise threat profiling and proportional responses, minimizing collateral damage. Challenges remain in attribution and rules of engagement in mixed airspace.",
-        "Early implementations are protecting military installations and naval vessels. Future iterations will feature real-time adaptation to novel swarm behaviors and potentially defensive swarms engaging hostile formations. Integration into broader air defense networks is a significant shift, with ongoing innovation driven by the accelerating arms race between swarm tactics and counter-swarm technologies."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "2013",
-          "event": "Raytheon tested a long-range diesel-powered high-power microwave cannon (later called Phaser) said to be capable of taking out drone swarms in milliseconds.",
-          "confidence": "low",
-          "source": {
-            "url": "https://spectrum.ieee.org/raytheon-sets-phasers-to-drone-destruction-with-directed-energy-weapon-test",
-            "title": "Raytheon Sets Phasers to Drone Destruction With Directed Energy Weapon Test"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2017-12",
-          "event": "Raytheon's Phaser high-power microwave engaged multiple UAV swarms and downed 33 drones, two and three at a time, at the US Army Maneuver Fires Integrated Experiment, Fort Sill.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://gpsworld.com/high-power-microwaves-and-lasers-defeat-drones-in-u-s-army-exercise/",
-            "title": "High-power microwaves and lasers defeat drones in U.S. Army exercise"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2020",
-          "event": "Raytheon's LIDS (KuRFS radar plus Coyote interceptors) began operating with the US Army in the CENTCOM area; Coyote Block 2 is described as defeating single drones and swarms.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.rtx.com/raytheon/news/2024/02/08/meet-lids-a-sure-shot-against-drones",
-            "title": "Meet the US Army's LIDS: A sure shot against drones"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2023-04-19",
-          "event": "US Army awarded Raytheon a $237M contract for KuRFS radars and Coyote effectors (fixed-site and mobile LIDS) for CENTCOM operations; Coyote Block 2 is stated to defeat single drones and swarms.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.prnewswire.com/news-releases/raytheon-technologies-awarded-237-million-counter-uas-contract-301800887.html",
-            "title": "Raytheon Technologies awarded $237 million counter-UAS contract"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "As aerial threats grow more diverse and sophisticated, AI has emerged as the backbone of modern military defense systems.",
-          "verdict": null,
-          "about": {
-            "title": "AI as a Shield",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-048"
-        }
-      ]
-    },
-    "tech:perovskite-silicon-tandem-solar-cells-7d666cce-d51f-4165-ad20-1ebe149404a1": {
-      "level": 8,
-      "explainer": "perovskite-silicon-tandem-solar-cells",
-      "explainer_text": {
-        "headline": "A perovskite layer added to silicon lets one cell capture a broader spectrum of sunlight.",
-        "caption": "Lab efficiencies have passed 33%, but perovskite still degrades with moisture, heat and UV exposure."
-      },
-      "description": [
-        "Perovskite-silicon tandem solar cells combine the strengths of both materials to achieve higher efficiencies than single-junction cells. As of mid-2026, laboratory efficiencies for these tandem cells have surpassed 35%, significantly outperforming the best commercially available silicon panels. Companies like Trinasolar and LONGi have reported certified cell efficiencies exceeding 32% and 35% respectively.",
-        "Despite these impressive cell-level achievements, the primary hurdle for widespread commercial adoption remains the long-term durability of perovskite materials. Perovskites are currently more susceptible to degradation from moisture, heat, and UV exposure compared to silicon. Addressing this stability challenge is critical for realizing the commercial potential of these advanced solar technologies. Korea has allocated significant R&D funding and set a target for 28%-efficient commercial modules by 2030, indicating a strong national interest in this technology."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "2009",
-          "event": "Kojima, Teshima, Shirai and Miyasaka report organometal halide perovskites (MAPbI3, MAPbBr3) as light absorbers in photovoltaic cells, the principle the perovskite top cell rests on.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://materials.hybrid3.duke.edu/materials/reference/25",
-            "title": "Organometal Halide Perovskites as Visible-Light Sensitizers for Photovoltaic Cells (reference record)"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2014-06",
-          "event": "Oxford PV is reported to investigate pairing perovskites with conventional silicon cells as a tandem to raise their output, before any perovskite/silicon tandem experiment was published.",
-          "confidence": "low",
-          "source": {
-            "url": "https://spectrum.ieee.org/green-tech/solar/perovskite-is-the-new-black-in-the-solar-world",
-            "title": "Perovskite Is the New Black in the Solar World"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2014-11-17",
-          "event": "EPFL and CSEM report a four-terminal tandem of a CH3NH3PbI3 top cell on a crystalline silicon heterojunction bottom cell at 13.4%, a gain over the single-junction perovskite reference.",
-          "confidence": "high",
-          "source": {
-            "url": "https://infoscience.epfl.ch/record/205419?ln=en",
-            "title": "Organic-inorganic halide perovskite/crystalline silicon four-terminal tandem solar cells"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2015-03",
-          "event": "MIT and Stanford integrate perovskite and silicon sub-cells in one monolithic 2-terminal 1 cm2 device through a silicon tunnel junction, at a stable 13.7%.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://dspace.mit.edu/handle/1721.1/96207",
-            "title": "A 2-terminal perovskite/silicon multijunction solar cell enabled by a silicon tunnel junction"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2020-09-14",
-          "event": "KAUST tests monolithic perovskite/silicon tandem cells outdoors in a hot, sunny climate and reports how field temperature shifts the optimal bandgap (Nature Energy).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.eurekalert.org/news-releases/774478",
-            "title": "KAUST news release on outdoor performance of perovskite/silicon tandem solar cells"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2024-09-05",
-          "event": "Oxford PV ships its first commercial 72-cell, 24.5% perovskite-silicon tandem modules to an unnamed US customer for a utility-scale installation.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://oxfordpv.com/news/20-more-powerful-tandem-solar-panels-enter-commercial-use-first-time-us",
-            "title": "20% more powerful tandem solar panels enter commercial use for the first time in the US"
-          }
-        }
-      ]
-    },
-    "tech:autonomous-tunnel-boring-underground-construction-3bfad5cc-0bf6-4a2b-af8e-e3df00d6535a": {
-      "level": 8,
-      "explainer": "autonomous-tunnel-boring-underground-construction",
-      "explainer_text": {
-        "headline": "Sensors and machine learning let a boring machine adjust its own steering and cutting speed.",
-        "caption": "Millimetre-level steering reduces the risk of ground settlement that can damage structures above."
-      },
-      "description": [
-        "Traditional tunnel boring machines (TBMs) require significant operator input for navigation and ground condition assessment. Autonomous tunnel boring integrates artificial intelligence, real-time sensor networks, and advanced control systems to enable TBMs and micro-tunneling rigs to operate with minimal human intervention. Sensors continuously monitor ground conditions, vibrations, hydraulic pressures, and positioning data. This information feeds machine learning algorithms that predict geological strata, optimize cutting speeds, and refine steering adjustments, achieving millimeter-level precision.",
-        "The primary benefit of autonomous systems in underground construction is enhanced steering accuracy. This precision significantly reduces the risk of ground settlement, which can cause damage to overlying structures. Furthermore, AI can proactively detect impending geological changes ahead of the cutting face, allowing for adaptive adjustments and leading to more predictable construction schedules. Automation also enhances safety by removing human operators from the immediate vicinity of the tunnel face.",
-        "As of early 2026, autonomous TBM technology has seen deployment in major infrastructure projects, particularly in Asian metro construction. The ongoing convergence of this technology with digital twins for real-time monitoring and predictive maintenance frameworks suggests a trajectory towards increasingly automated underground construction processes."
-      ],
-      "history": [
-        {
-          "level": 6,
-          "reached_on": "1988-06",
-          "event": "Hazama-gumi presented SDACS, a shield driving automatic control system with direction control and face control, already introduced into a number of projects.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.iaarc.org/publications/proceedings_of_the_5th_isarc/tunneling_by_robot_shield_driving_automatic_control_system.html",
-            "title": "Tunneling by Robot Shield Driving Automatic Control System (5th ISARC, 1988)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1995-10",
-          "event": "An automatic direction control system for a Komatsu TG540 TBM has run on the Tsukui headrace tunnel since October 1995.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.iaarc.org/publications/proceedings_of_the_13th_isarc/development_of_an_automatic_direction_control_system_for_tbm.html",
-            "title": "Development of an automatic direction control system for TBM (13th ISARC, 1996)"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2026-05",
-          "event": "Robbins and Gamuda Technologies signed a deal. Robbins will adopt and deploy Gamuda's A-TBM autonomous TBM technology on non-Gamuda projects. The system already runs on two TBMs on Sydney Metro West.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.thestar.com.my/starpicks/2026/08/22/exporting-malaysian-expertise-one-tunnel-at-a-time",
-            "title": "Exporting Malaysian expertise, one tunnel at a time"
-          }
         }
       ]
     }

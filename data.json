@@ -3915,7 +3915,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-30T23:09:45.612Z",
+  "built_at": "2026-12-31T09:55:11.082Z",
   "implications": [
     {
       "id": "imp-001",
@@ -3946,7 +3946,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Backing rare-metal-free storage alloys and sensors positions TMG to lower urban hydrogen depot costs for Toei fuel-cell buses and commercial fleets.",
-      "belief_delta": "Previously viewed urban hydrogen as constrained by imported electrolyzer and rare-metal costs; TMG's six joint R&D projects target domestic rare-metal-free storage alloys for Toei fleets.",
+      "belief_delta": "TMG's six joint R&D projects target domestic rare-metal-free storage alloys for Toei fleets.",
       "time_horizon": "3-5y",
       "confidence": "medium",
       "status": "accepted"
@@ -3963,7 +3963,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Raising the 2035 GHG cut target to at least 60% accelerates annual emissions tracking and building-level decarbonization enforcement.",
-      "belief_delta": "Previously anchored Zero Emission Tokyo around its 2030 halfway mark; publishing the 60%+ 2035 GHG target locks in a steeper post-2030 building decarbonization trajectory.",
+      "belief_delta": "Tokyo explains in public how it wants to cut emissions by at least 60% by 2035, from the level of 2000.",
       "time_horizon": "3-5y",
       "confidence": "high",
       "status": "accepted"
@@ -3996,7 +3996,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Targeting 1 GW of lightweight Air Solar by 2035 unlocks older school and shelter rooftops that cannot bear conventional silicon panel loads.",
-      "belief_delta": "Previously assumed older Tokyo rooftops could not support solar mandates due to weight limits; TMG's 1 GW lightweight perovskite Air Solar target unlocks legacy schools and shelters.",
+      "belief_delta": "TMG's 1 GW lightweight perovskite Air Solar target unlocks legacy schools and shelters.",
       "time_horizon": "3-5y",
       "confidence": "high",
       "status": "accepted"
@@ -4013,7 +4013,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "TMG must align its metropolitan crisis command and data feeds with the new National Disaster Management Agency's unified protocols.",
-      "belief_delta": "Previously treated metropolitan disaster command as primarily a TMG-led operation; launching the National Disaster Management Agency requires tight alignment with unified national protocols.",
+      "belief_delta": "Japan now has a National Disaster Management Agency, so Tokyo has to align its own command with it.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -4226,7 +4226,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Proposed national overtourism funding could let Tokyo Metropolitan Government seek co-financing to disperse crowds on Tokyo transit and route tourism to the Tama area and islands.",
-      "belief_delta": "Previously assumed municipalities had to absorb overtourism costs from local budgets; Japan's draft FY2027 tourism budget proposes ¥23.6 billion for visitor infrastructure and overtourism measures, a possible source of national co-financing.",
+      "belief_delta": "Japan's draft FY2027 tourism budget proposes ¥23.6 billion for visitor infrastructure and overtourism measures, a possible source of national co-financing.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -4259,7 +4259,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Suspending Toei's late-night bus routes exposes how acute driver shortages are already eroding Tokyo's 24-hour urban mobility and night-time economy.",
-      "belief_delta": "Previously viewed driver shortages as a gradual staffing headwind; Toei's total suspension of late-night buses proves 24-hour urban transit capacity is already contracting.",
+      "belief_delta": "Toei stopped all its late-night buses in March 2026, so late travel depends more on shared rides.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -4308,7 +4308,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Holding 2nd place in GPCI 2026 reinforces Tokyo's ability to attract global talent, green-bond investors, and international corporate headquarters.",
-      "belief_delta": "Previously questioned whether inflation and demographic aging would erode Tokyo's global standing; holding 2nd place in GPCI 2026 confirms resilient talent and green-finance pull.",
+      "belief_delta": "Tokyo keeps second place among 48 cities in the Global Power City Index.",
       "time_horizon": "1-3y",
       "confidence": "medium",
       "status": "accepted"
@@ -4325,7 +4325,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "A 4.7% H1 2026 birth rebound signals early policy traction, raising near-term demand for seamless digital childcare enrollment and ward nursery capacity.",
-      "belief_delta": "Previously assumed Tokyo's birthrate decline was structurally irreversible; a 4.7% H1 2026 birth rebound signals early traction from children-first subsidies and raises near-term nursery demand.",
+      "belief_delta": "A 4.7% H1 2026 birth rebound signals early traction from children-first subsidies and raises near-term nursery demand.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -4412,7 +4412,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:japan-tokyo",
-    "checked_at": "2026-12-30T23:09:45.561Z",
+    "checked_at": "2026-12-31T09:55:11.026Z",
     "gaps": [
       {
         "kind": "unreviewed_hypothesis_challenge",
@@ -4699,6 +4699,8 @@
         "caption": "Short context windows keep the conversation fluid across languages, without relying on a human interpreter."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "The pipeline uses speech recognition to turn spoken words into text, then machine translation to render them in another language. A cloned voice speaks the translation with the speaker's vocal tone, rhythm and emotion. At the same time, a generative model adjusts the face so the lips follow the new audio.",
         "Broadcasts, meetings and online videos can reach speakers of other languages without a human interpreter. The limit comes from working live: to keep delay low, the system translates short stretches of speech with little surrounding context."
       ],
@@ -4785,6 +4787,8 @@
         "caption": "Auditors can trace each tonne from issuance to retirement."
       },
       "description": [
+        "A prototype works in real conditions, and use is still limited to pilots: 3 approved dMRV pilot projects.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A verification layer gathers data from business software, field sensors, drone images and satellite feeds. Each measurement is logged with a cryptographic signature, and AI checks look for anomalies and double counting. Smart contracts or tamper-proof registries then record who held each credit or certificate.",
         "Auditors use the record to trace each tonne of carbon from issuance to retirement. The system serves carbon projects, corporate emissions claims and national greenhouse gas inventories, and replaces much of the manual work of compiling evidence."
       ],
@@ -4861,6 +4865,8 @@
         "caption": "Subtle correlations that human operators miss can surface before a threat escalates."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Adoption, Dependencies.",
         "Threat detection models take in streams from radar, radio receivers, network traffic and behavioral records. Deep learning establishes what normal activity looks like and flags departures that suggest hostile intent. Processors near the sensors analyze data in real time, and a central fusion engine links findings from different domains.",
         "The system keeps constant watch for defense and for the protection of critical infrastructure. By correlating cyber, electronic and physical signals, it can reveal subtle connections that human operators monitoring each source would miss."
       ],
@@ -4957,6 +4963,8 @@
         "caption": "Outages can be much shorter, because the network detects, isolates and reroutes on its own, in milliseconds."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "Distributed sensors and smart meters feed grid measurements to the algorithms, which use machine learning to spot anomalies. When a fault appears, the software diagnoses it and isolates the affected section. It then calculates a new route for power that keeps the rest of the system stable.",
         "The aim is shorter outages, because the network reconfigures itself instead of waiting for people to find the fault and switch lines. The same monitoring can flag degrading equipment, so crews can repair it before it fails."
       ],
@@ -5033,6 +5041,8 @@
         "caption": "Power is generated and distributed on site, and the containerized format cuts deployment from months to weeks."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Rules, Fiction, Dependencies.",
         "One or two containers hold the main equipment of the mini-grid, including batteries, inverters and controls. They are delivered to the site, installed and connected to solar panels. The batteries store energy from the panels, and local wires carry power to nearby homes and businesses.",
         "These systems bring electricity to places such as villages without a national grid connection. Assembling the equipment in advance shortens the work on site, compared with designing and building each power station individually."
       ],
@@ -5099,6 +5109,8 @@
         "caption": "A persona built from stolen and invented data can be flagged before an account opens, even when standard verification misses it."
       },
       "description": [
+        "It works in real use, and it is the standard choice in North America.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "A detection system examines whether the name, birth date, address and ID number in an application fit together. It compares them across records and institutions, and follows how the identity's credit history develops. Machine learning models flag inconsistencies, sometimes drawing on signals from the applicant's device and behavior.",
         "The job is to stop a fake persona before an account opens, or to catch it while it builds credit. Standard identity checks can pass such a persona because parts of its data are genuine."
       ],
@@ -5215,6 +5227,8 @@
         "caption": "Paying contactless with a biometric check means less card handling and less exposure of payment data."
       },
       "description": [
+        "It is fully proven, and it is the standard choice: 56% of global e-commerce consumer spend.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "A digital wallet keeps cards, keys and credentials on a device such as a smartphone. When the owner pays, tokenization sends a stand-in code, so the sensitive card data stays away from the checkout. A biometric check, such as a fingerprint or face scan, confirms who is paying.",
         "Paying this way needs no physical card and exposes less payment data. The same wallet can also hold transit passes, loyalty cards and proof of identity, such as a driver's license."
       ],
@@ -5491,6 +5505,8 @@
         "caption": "People control their own identity data, while their past actions build a reputation in trust registries that work across platforms."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Decentralized identity gives each person or organization cryptographic keys, held in a digital wallet. A trusted institution or peer network signs a credential, which is a statement about the holder. A service checks the signature, and the holder can disclose one attribute without revealing the rest. Past actions can also be scored into a reputation that other platforms look up.",
         "The purpose is to prove identity, humanity or qualifications across services without depending on each provider's separate login. A key alone does not show that one unique person holds it, so someone with many identities can game a reputation."
       ],
@@ -5597,6 +5613,9 @@
         "caption": "Its scale, massing and fit with the surroundings can be judged on the spot, before it is built."
       },
       "description": [
+        "It works in realistic test conditions, and commercial use is at an early stage.",
+        "Too early: Cost, Rules.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "A phone, tablet or headset films the site and draws a three-dimensional model of the proposal over the live view. Computer vision and satellite positioning anchor the model to real coordinates. As the viewer walks around, the virtual structure stays in place among the real streets and buildings.",
         "Planners and residents use it to judge the scale, massing and fit of a project before construction. Unlike blueprints or renderings, it needs no skill in reading drawings, which helps more people comment on a design and spot conflicts early."
       ],
@@ -5886,13 +5905,15 @@
       ]
     },
     "tech:construction-digital-twins-327e53a3-4a61-41c6-b637-9b1a4f444863": {
-      "level": 7,
+      "level": 8,
       "explainer": "construction-digital-twins",
       "explainer_text": {
         "headline": "A digital twin is a model of the building site that changes as the site does.",
         "caption": "Live data keeps the replica current, so when a delivery is late the team sees which later work moves and can replan."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "A construction twin combines a three-dimensional model with live data from drones, site sensors, worker trackers, weather stations and schedule software. These feeds update the replica as work proceeds. Some twins also simulate structural loads, concrete curing and equipment movement, so a team can test a change before making it on site.",
         "Contractors, engineers, suppliers and safety managers use the twin as a shared view of the project. When a delivery slips or a concrete pour moves, it can work out which later tasks are affected, so the team can replan."
       ],
@@ -5946,6 +5967,16 @@
             "url": "https://dev.classmethod.jp/articles/aws-summit-online-2021-cus-37/",
             "title": "建設現場の遠隔管理をスマートに 〜建設現場のデジタルツインを実現〜 (CUS-37) #AWSSummit"
           }
+        },
+        {
+          "level": 8,
+          "reached_on": "2021-06-08",
+          "event": "Komatsu released Smart Construction Dashboard, a commercial web application that combines design plans, drone surveys and machine data into an up-to-date 3D view of a construction site.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cesium.com/blog/2021/06/08/smart-construction-dashboard-now-available",
+            "title": "Smart Construction Dashboard Now Available"
+          }
         }
       ],
       "forecasts": [
@@ -5989,6 +6020,8 @@
         "caption": "Listeners hear translated speech that keeps the original tone and pacing, and on video the mouth is redrawn to match the new sounds."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage: 30,000,000 users.",
+        "No record yet: Barriers, Dependencies.",
         "Speech recognition picks out the words in the incoming audio, and machine translation renders them in the target language. A cloned voice speaks the result with the original tone and pacing. When video is available, the system reshapes the speaker's lips to match the new sounds.",
         "The job is to let one speaker reach audiences in several languages without human interpreters, for example in broadcasts, conferences and webinars."
       ],
@@ -6075,6 +6108,8 @@
         "caption": "Within defined operating areas this works as a business: Waymo passed 150,000 paid trips a week by late 2025."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Barriers, Dependencies.",
         "Riders request a robotaxi through an app, and the service dispatches a vehicle from its fleet. Software trained on driving data reads lidar, radar and cameras to steer the car. Depots charge and clean the vehicles, remote staff help with unusual situations, and the operator keeps its maps updated.",
         "The service offers on-demand rides without paying a driver to sit in each car. Its vehicles drive only within defined operating areas, and conditions such as snow or complex highways are harder for the software to handle."
       ],
@@ -6523,70 +6558,6 @@
         }
       ]
     },
-    "tech:autonomous-tunnel-boring-underground-construction-3bfad5cc-0bf6-4a2b-af8e-e3df00d6535a": {
-      "level": 8,
-      "explainer": "autonomous-tunnel-boring-underground-construction",
-      "explainer_text": {
-        "headline": "Sensors and machine learning let a boring machine adjust its own steering and cutting speed.",
-        "caption": "Millimetre-level steering reduces the risk of ground settlement that can damage structures above."
-      },
-      "description": [
-        "An autonomous boring machine carries sensors that track ground conditions, vibration, hydraulic pressure and its own position. Machine learning models read these signals to estimate the rock and soil around the cutting face. The control system then adjusts steering, cutting speed and thrust as the ground changes.",
-        "The job is to excavate tunnels on a precise line, which reduces the risk that the ground settles and damages structures above. Instead of relying on an operator to judge the ground and correct course, the machine makes those adjustments itself and keeps people away from the tunnel face."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1966-03-11",
-          "event": "Habegger (Thun, Switzerland) filed for a tunnel driving machine whose steering can be run automatically: a gyro compass measures course deviation and electronic circuits command the correction. The patent reports no test.",
-          "confidence": "high",
-          "source": {
-            "url": "https://patents.google.com/patent/US3415574A/en",
-            "title": "US3415574A - Tunnel driving machine steering system"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1988-03-15",
-          "event": "A fuzzy controller for shield face pressure and direction control was field tested on an earth pressure shield drive of 1165 m in sand, and the authors confirmed its effectiveness.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.bohrium.com/paper-details/application-of-fuzzy-reasoning-to-the-control-of-shield-tunnelling/811637634706178052-17263",
-            "title": null
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1988-06",
-          "event": "Hazama-gumi presented SDACS, a shield driving automatic control system with direction control and face control, already introduced into a number of projects.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.iaarc.org/publications/proceedings_of_the_5th_isarc/tunneling_by_robot_shield_driving_automatic_control_system.html",
-            "title": "Tunneling by Robot Shield Driving Automatic Control System (5th ISARC, 1988)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1995-10",
-          "event": "An automatic direction control system for a Komatsu TG540 TBM has run on the Tsukui headrace tunnel since October 1995.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.iaarc.org/publications/proceedings_of_the_13th_isarc/development_of_an_automatic_direction_control_system_for_tbm.html",
-            "title": "Development of an automatic direction control system for TBM (13th ISARC, 1996)"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2026-05",
-          "event": "Robbins and Gamuda Technologies signed a deal. Robbins will adopt and deploy Gamuda's A-TBM autonomous TBM technology on non-Gamuda projects. The system already runs on two TBMs on Sydney Metro West.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.thestar.com.my/starpicks/2026/08/22/exporting-malaysian-expertise-one-tunnel-at-a-time",
-            "title": "Exporting Malaysian expertise, one tunnel at a time"
-          }
-        }
-      ]
-    },
     "tech:carbon-accounting-platforms-11b64d93-4646-458d-8294-ded665a2dc85": {
       "level": 8,
       "explainer": "carbon-accounting-platforms",
@@ -6595,6 +6566,8 @@
         "caption": "Emissions factors convert fuel, power and supplier records into a ledger with an audit-ready trail for regulatory reporting."
       },
       "description": [
+        "It works in real use, and it is the standard choice: 66.7% of global corporate market capitalization.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A carbon accounting platform collects utility bills, fuel purchases, supplier spending and meter readings from business systems. It multiplies these activity records by emissions factors, which state how much gas a unit of each activity releases. Suppliers can add their own measurements through surveys or data links. The results go into a ledger that auditors can trace back to the source records.",
         "Companies use the ledger to report emissions, plan reductions and test how an efficiency project or material swap affects their targets. A figure built from a generic factor is an estimate, so it can miss how a particular supplier actually produces."
       ],
@@ -6671,6 +6644,8 @@
         "caption": "The hydrogen carries no fossil carbon, and ports can ship it as liquid hydrogen or ammonia."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Fiction.",
         "An electrolyzer holds two electrodes, an anode and a cathode, separated by an electrolyte that carries charged particles between them. Electricity drives the reaction, so water comes apart into hydrogen and oxygen. The electrolyte can be an alkaline liquid, a solid plastic membrane or a ceramic that works at very high temperatures.",
         "The process supplies hydrogen without using fossil fuels, and ports can ship it as liquid hydrogen or as ammonia. One limit comes from the power source: renewable electricity fluctuates, and ramping an electrolyzer up and down can degrade its materials."
       ],
@@ -6767,6 +6742,8 @@
         "caption": "Real-time data keeps the replica current, and physics models with machine learning predict what a failure or a fix would do."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "The twin takes in readings from grid control systems, smart meters and weather sensors, along with records of the equipment. Physics-based models calculate how power flows, how equipment heats and how generators respond. Machine learning finds patterns in the data and predicts the states the system is heading toward.",
         "Grid operators use the replica to rehearse the loss of a line or generator without putting equipment or service at risk. It also helps them judge proposed investments, check new control methods and schedule maintenance according to the actual wear on equipment."
       ],
@@ -6848,6 +6825,8 @@
     "tech:insar-ground-motion-monitoring-62bd4319-2839-502b-9ddd-6bf146fbda92": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
         "InSAR compares radar images of one place, taken at different times from the same position in orbit. A change in the phase of the returned signal shows how far a surface moved toward or away from the satellite. Processing a long series of images picks out stable reflecting points and tracks each one over years.",
         "Authorities can use it to map subsidence and landslides and to watch dams, bridges, railways and buildings across large areas. The radar measures movement only along its line of sight, so it is less sensitive to north-south motion."
       ]
@@ -6860,6 +6839,8 @@
         "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "The platform connects through software interfaces to operators such as public transit, ride-hailing and bike or scooter services. It gathers their schedules and live availability, and a routing algorithm proposes journeys that combine them. The traveler books and pays through one account, and the platform divides the revenue among operators.",
         "One app replaces a separate ticket for each leg, to make shared and public transport easier to choose than a private car. A journey can only include operators that agree to share their data and sell through the platform."
       ],
@@ -6936,6 +6917,8 @@
         "caption": "The repair can be scheduled into planned downtime instead of arriving as an emergency."
       },
       "description": [
+        "It is fully proven, and it is in mainstream use.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Sensors on a machine record signals such as vibration, sound, temperature and pressure, and oil analysis can add more. Models learn from past failures, then search the incoming readings for subtle changes that signal wear. Some also identify the kind of fault and create a work order in the maintenance management system.",
         "A forecast lets crews repair equipment during planned downtime. The usual alternatives are to wait for a breakdown, or to replace parts on a fixed calendar while they still have useful life."
       ],
@@ -7030,6 +7013,8 @@
         "caption": "Critical facilities such as hospitals can stay powered while grid-forming inverters hold voltage and frequency stable."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A microgrid links sources such as solar panels, wind turbines, batteries and backup generators within a defined area. Local controllers manage each asset, while a higher-level system coordinates them. When the main grid fails, the microgrid disconnects and runs as an island. Grid-forming inverters then hold voltage and frequency stable.",
         "The job is to keep places such as hospitals, water plants and emergency centers powered when a wider blackout hits. With renewables and storage, a microgrid can ride through long outages with less reliance on fuel deliveries than backup generators need."
       ],
@@ -7136,6 +7121,8 @@
         "caption": "A verifier can check the issuer's signature, often using public keys and a distributed ledger, without relying on the issuer each time."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "A trusted issuer signs a credential cryptographically, and the holder stores it in the identity wallet, for example on a phone. When a service asks for proof, the holder presents only the details it needs. The verifier checks the issuer's signature using public keys, often recorded on a distributed ledger, without contacting the issuer each time.",
         "These wallets let a person prove facts about themselves while keeping control of the data, instead of leaving it with central organizations. Sharing only selected details reduces how much personal information each service receives."
       ],
@@ -7227,6 +7214,8 @@
     "tech:underground-flood-control-tunnels-7af22ae7-95f9-4afc-9c69-6ead404fd540": {
       "level": 9,
       "description": [
+        "It is fully proven, but use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Inlet shafts take water that a river or sewer cannot carry and drop it into a large tunnel or reservoir deep below the streets. The water is held there or moved elsewhere. After the peak passes, pumps send it to a river or a treatment plant.",
         "Building downward adds drainage capacity where the land above is already occupied. The volume is fixed, so sewers overflow again once the tunnel is full. Streets can also still flood when rain exceeds what the older local sewers can take in."
       ],
@@ -7301,6 +7290,8 @@
         "caption": "Planners can simulate a flood or a new transit line before anything physical is built."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "An urban digital twin combines geographic map data, networked sensors and simulation software into a 3D replica. Live readings keep the replica in step with the real place, unlike a static map or architectural model. Planners change conditions in the model, for example by adding a transit line, and simulate the effects.",
         "A twin lets planners test traffic changes, evacuations, flooding or urban heat before acting in the physical city. It also gives agencies that work separately a common picture for their decisions."
       ],
@@ -7447,6 +7438,8 @@
         "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "The platform connects through software interfaces to operators such as public transit, ride-hailing and bike or scooter services. It gathers their schedules and live availability, and a routing algorithm proposes journeys that combine them. The traveler books and pays through one account, and the platform divides the revenue among operators.",
         "One app replaces a separate ticket for each leg, to make shared and public transport easier to choose than a private car. A journey can only include operators that agree to share their data and sell through the platform."
       ],
@@ -7523,6 +7516,8 @@
         "caption": "Each layer absorbs a different part of the spectrum, so a tandem cell turns more of the same sunlight into power."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Fiction.",
         "The perovskite layer, usually based on lead or tin, absorbs sunlight and frees electric charges. A neighboring material draws off the positive charges and passes them to an electrode. Makers deposit the absorber from a liquid solution, for example by spin coating, inkjet printing or coating a moving roll.",
         "These cells can be flexible, light or semi-transparent, which suits facades and windows. Stacked on silicon, a perovskite layer captures light that silicon wastes. The limit is stability: moisture and ultraviolet light degrade perovskite faster than silicon."
       ],
@@ -7649,6 +7644,8 @@
         "caption": "Planners can simulate a flood or a new transit line before anything physical is built."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "An urban digital twin combines geographic map data, networked sensors and simulation software into a 3D replica. Live readings keep the replica in step with the real place, unlike a static map or architectural model. Planners change conditions in the model, for example by adding a transit line, and simulate the effects.",
         "A twin lets planners test traffic changes, evacuations, flooding or urban heat before acting in the physical city. It also gives agencies that work separately a common picture for their decisions."
       ],
@@ -7795,6 +7792,8 @@
         "caption": "Each layer absorbs a different part of the spectrum, so a tandem cell turns more of the same sunlight into power."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Fiction.",
         "The perovskite layer, usually based on lead or tin, absorbs sunlight and frees electric charges. A neighboring material draws off the positive charges and passes them to an electrode. Makers deposit the absorber from a liquid solution, for example by spin coating, inkjet printing or coating a moving roll.",
         "These cells can be flexible, light or semi-transparent, which suits facades and windows. Stacked on silicon, a perovskite layer captures light that silicon wastes. The limit is stability: moisture and ultraviolet light degrade perovskite faster than silicon."
       ],
@@ -7913,46 +7912,63 @@
         }
       ]
     },
-    "tech:emergency-response-civil-defense-33adc614-fa86-4950-8788-3c930dfbcbdc": {
-      "level": 7,
-      "explainer": "emergency-response-civil-defense",
-      "explainer_text": {
-        "headline": "Machine learning turns hazard signals into forecasts, so response can start before a disaster hits.",
-        "caption": "People can evacuate and resources can move into place early, and robots can then search for survivors where access is dangerous."
-      },
+    "tech:earthquake-early-warning-systems-6736e290-66ff-4411-ac59-da00b8965f99": {
+      "level": 9,
       "description": [
-        "Predictive systems feed seismic, weather, ocean buoy and social media data into machine learning models that forecast hazards. Robots enter collapsed buildings, contaminated sites or flood zones carrying thermal cameras, gas detectors, laser scanners and radio relays. Their readings help build a shared picture for the responding agencies.",
-        "Forecasts let authorities evacuate people and move supplies before a disaster hits. Once it has, robots search for survivors, assess damaged structures and restore communication links without putting more rescuers at risk."
+        "It is fully proven, and it is the standard choice: 99.6% of municipalities in Japan.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "Seismic sensors pick up P-waves, the fast waves that arrive first. Software estimates the location and magnitude from a few seconds of data and forecasts the shaking to follow. Alerts then go out through broadcasts, sirens, phones and dedicated devices.",
+        "The warning does not predict earthquakes, but it can give people and machines seconds to minutes to act. Places close to the source may be shaken before any alert arrives, because detection and processing take time."
       ],
       "history": [
         {
           "level": 2,
-          "reached_on": "1997-02-20",
-          "event": "Tadokoro and colleagues publish specifications for robotic rescue facilities for future huge earthquakes, drawn from the Kobe 1995 rescue, and frame rescue robotics as an application. No experiment is shown.",
+          "reached_on": "1868",
+          "event": "J.D. Cooper proposed detectors 10 to 100 miles from San Francisco that would send an electric current over wires and ring a city alarm bell before a damaging wave arrived.",
+          "confidence": "high",
+          "source": {
+            "url": "https://spectrum.ieee.org/a-brief-history-of-earthquake-warnings",
+            "title": "A Brief History of Earthquake Warnings"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1983",
+          "event": "The prototype of UrEDAS, the Japanese National Railways research institute's P-wave earthquake detection and alarm system, was completed.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.fujipress.jp/jrm/rb/robot000900010046/",
-            "title": "On Robotic Rescue Facilities for Disastrous Earthquakes: From the Great Hanshin-Awaji (Kobe) Earthquake"
+            "url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%AC%E3%83%80%E3%82%B9",
+            "title": "ユレダス"
           }
         },
         {
           "level": 5,
-          "reached_on": "2000-07-29",
-          "event": "Five US university teams ran rescue robots in the NIST transportable collapsed-building arenas at the AAAI Rescue Robot League competition in Austin. This was the first competition use of the arenas.",
+          "reached_on": "1984",
+          "event": "Trial observation with the UrEDAS prototype began, the year after the prototype was completed.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.nist.gov/node/435696",
-            "title": "2000 AAAI Rescue Robot League Competition (NIST)"
+            "url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%AC%E3%83%80%E3%82%B9",
+            "title": "ユレダス"
           }
         },
         {
           "level": 7,
-          "reached_on": "2001-09",
-          "event": "CRASAR deployed rescue robots into the World Trade Center rubble to search for victims and survivors.",
+          "reached_on": "1988",
+          "event": "UrEDAS entered practical use, issuing warnings from single stations after P-wave arrival. Another Nakamura paper places this first use in the Seikan undersea tunnel's disaster prevention system.",
           "confidence": "medium",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Rescue_robot",
-            "title": "Rescue robot"
+            "url": "https://www.jstage.jst.go.jp/article/jscej1984/1996/531/1996_531_1/_article/-char/en",
+            "title": "Research on integrated earthquake disaster prevention system (Nakamura, 1996)"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2007-10-01",
+          "event": "Japan's nationwide Earthquake Early Warning service began. Private providers and phone carriers then offered alerts and receivers, including a paid Weathernews service from 15 October 2007.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Earthquake_Early_Warning_(Japan)",
+            "title": "Earthquake Early Warning (Japan)"
           }
         }
       ]
@@ -7965,6 +7981,8 @@
         "caption": "Satellite imagery, intelligence and logistics feed one picture, and each course of action is tested against a simulated adversary, then ranked by success odds and resource needs."
       },
       "description": [
+        "A full prototype has been shown to work, and commercial use is at an early stage: 80,000 users in the United States.",
+        "No record yet: Cost, Dependencies.",
         "Satellite imagery, intelligence and logistics data feed the system, which merges them into a single view of the operation. Neural networks trained on historical data and wargames propose plans and rank them by likelihood of success and resource needs. In automated red-teaming, an AI plays the adversary and probes those plans for weaknesses.",
         "The system is for planning missions and supply when there is more information than a human staff can process. It joins data that otherwise sits in separate silos, and recalculates options as battlefield conditions change."
       ],
@@ -8029,6 +8047,8 @@
         "caption": "A response matched to each threat, such as net capture, helps limit collateral damage and spare authorized drones."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Fiction, Dependencies.",
         "A counter-swarm system combines radar, optical, acoustic and radio-frequency sensors to build a profile of each threat. Software analyzes flight patterns and communication signals to separate hostile drones from authorized ones. Interceptor drones then engage the targets with projectiles, nets, electromagnetic pulses or directed energy.",
         "The job is to protect bases, ships and critical infrastructure from attackers who use many low-cost drones to overwhelm conventional air defenses. Identification is the built-in difficulty, because commercial, hobbyist and hostile drones can share the same airspace."
       ],
@@ -8107,64 +8127,149 @@
         }
       ]
     },
-    "tech:earthquake-early-warning-systems-6736e290-66ff-4411-ac59-da00b8965f99": {
-      "level": 9,
+    "tech:autonomous-tunnel-boring-underground-construction-3bfad5cc-0bf6-4a2b-af8e-e3df00d6535a": {
+      "level": 8,
+      "explainer": "autonomous-tunnel-boring-underground-construction",
+      "explainer_text": {
+        "headline": "Sensors and machine learning let a boring machine adjust its own steering and cutting speed.",
+        "caption": "Millimetre-level steering reduces the risk of ground settlement that can damage structures above."
+      },
       "description": [
-        "Seismic sensors pick up P-waves, the fast waves that arrive first. Software estimates the location and magnitude from a few seconds of data and forecasts the shaking to follow. Alerts then go out through broadcasts, sirens, phones and dedicated devices.",
-        "The warning does not predict earthquakes, but it can give people and machines seconds to minutes to act. Places close to the source may be shaken before any alert arrives, because detection and processing take time."
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "An autonomous boring machine carries sensors that track ground conditions, vibration, hydraulic pressure and its own position. Machine learning models read these signals to estimate the rock and soil around the cutting face. The control system then adjusts steering, cutting speed and thrust as the ground changes.",
+        "The job is to excavate tunnels on a precise line, which reduces the risk that the ground settles and damages structures above. Instead of relying on an operator to judge the ground and correct course, the machine makes those adjustments itself and keeps people away from the tunnel face."
       ],
       "history": [
         {
           "level": 2,
-          "reached_on": "1868",
-          "event": "J.D. Cooper proposed detectors 10 to 100 miles from San Francisco that would send an electric current over wires and ring a city alarm bell before a damaging wave arrived.",
+          "reached_on": "1966-03-11",
+          "event": "Habegger (Thun, Switzerland) filed for a tunnel driving machine whose steering can be run automatically: a gyro compass measures course deviation and electronic circuits command the correction. The patent reports no test.",
           "confidence": "high",
           "source": {
-            "url": "https://spectrum.ieee.org/a-brief-history-of-earthquake-warnings",
-            "title": "A Brief History of Earthquake Warnings"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1983",
-          "event": "The prototype of UrEDAS, the Japanese National Railways research institute's P-wave earthquake detection and alarm system, was completed.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%AC%E3%83%80%E3%82%B9",
-            "title": "ユレダス"
+            "url": "https://patents.google.com/patent/US3415574A/en",
+            "title": "US3415574A - Tunnel driving machine steering system"
           }
         },
         {
           "level": 5,
-          "reached_on": "1984",
-          "event": "Trial observation with the UrEDAS prototype began, the year after the prototype was completed.",
+          "reached_on": "1988-03-15",
+          "event": "A fuzzy controller for shield face pressure and direction control was field tested on an earth pressure shield drive of 1165 m in sand, and the authors confirmed its effectiveness.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.bohrium.com/paper-details/application-of-fuzzy-reasoning-to-the-control-of-shield-tunnelling/811637634706178052-17263",
+            "title": null
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1988-06",
+          "event": "Hazama-gumi presented SDACS, a shield driving automatic control system with direction control and face control, already introduced into a number of projects.",
           "confidence": "medium",
           "source": {
-            "url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%AC%E3%83%80%E3%82%B9",
-            "title": "ユレダス"
+            "url": "https://www.iaarc.org/publications/proceedings_of_the_5th_isarc/tunneling_by_robot_shield_driving_automatic_control_system.html",
+            "title": "Tunneling by Robot Shield Driving Automatic Control System (5th ISARC, 1988)"
           }
         },
         {
           "level": 7,
-          "reached_on": "1988",
-          "event": "UrEDAS entered practical use, issuing warnings from single stations after P-wave arrival. Another Nakamura paper places this first use in the Seikan undersea tunnel's disaster prevention system.",
+          "reached_on": "1995-10",
+          "event": "An automatic direction control system for a Komatsu TG540 TBM has run on the Tsukui headrace tunnel since October 1995.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.jstage.jst.go.jp/article/jscej1984/1996/531/1996_531_1/_article/-char/en",
-            "title": "Research on integrated earthquake disaster prevention system (Nakamura, 1996)"
+            "url": "https://www.iaarc.org/publications/proceedings_of_the_13th_isarc/development_of_an_automatic_direction_control_system_for_tbm.html",
+            "title": "Development of an automatic direction control system for TBM (13th ISARC, 1996)"
           }
         },
         {
-          "level": 9,
-          "reached_on": "2007-10-01",
-          "event": "Japan's nationwide Earthquake Early Warning service began. Private providers and phone carriers then offered alerts and receivers, including a paid Weathernews service from 15 October 2007.",
+          "level": 8,
+          "reached_on": "2026-05",
+          "event": "Robbins and Gamuda Technologies signed a deal. Robbins will adopt and deploy Gamuda's A-TBM autonomous TBM technology on non-Gamuda projects. The system already runs on two TBMs on Sydney Metro West.",
           "confidence": "medium",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Earthquake_Early_Warning_(Japan)",
-            "title": "Earthquake Early Warning (Japan)"
+            "url": "https://www.thestar.com.my/starpicks/2026/08/22/exporting-malaysian-expertise-one-tunnel-at-a-time",
+            "title": "Exporting Malaysian expertise, one tunnel at a time"
           }
         }
       ]
+    },
+    "tech:emergency-response-civil-defense-33adc614-fa86-4950-8788-3c930dfbcbdc": {
+      "level": 7,
+      "explainer": "emergency-response-civil-defense",
+      "explainer_text": {
+        "headline": "Machine learning turns hazard signals into forecasts, so response can start before a disaster hits.",
+        "caption": "People can evacuate and resources can move into place early, and robots can then search for survivors where access is dangerous."
+      },
+      "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
+        "Predictive systems feed seismic, weather, ocean buoy and social media data into machine learning models that forecast hazards. Robots enter collapsed buildings, contaminated sites or flood zones carrying thermal cameras, gas detectors, laser scanners and radio relays. Their readings help build a shared picture for the responding agencies.",
+        "Forecasts let authorities evacuate people and move supplies before a disaster hits. Once it has, robots search for survivors, assess damaged structures and restore communication links without putting more rescuers at risk."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1997-02-20",
+          "event": "Tadokoro and colleagues publish specifications for robotic rescue facilities for future huge earthquakes, drawn from the Kobe 1995 rescue, and frame rescue robotics as an application. No experiment is shown.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.fujipress.jp/jrm/rb/robot000900010046/",
+            "title": "On Robotic Rescue Facilities for Disastrous Earthquakes: From the Great Hanshin-Awaji (Kobe) Earthquake"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2000-07-29",
+          "event": "Five US university teams ran rescue robots in the NIST transportable collapsed-building arenas at the AAAI Rescue Robot League competition in Austin. This was the first competition use of the arenas.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.nist.gov/node/435696",
+            "title": "2000 AAAI Rescue Robot League Competition (NIST)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2001-09",
+          "event": "CRASAR deployed rescue robots into the World Trade Center rubble to search for victims and survivors.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Rescue_robot",
+            "title": "Rescue robot"
+          }
+        }
+      ]
+    }
+  },
+  "compare_finding": {
+    "text": "Vienna, Paris and Tokyo have more overnight stays and fewer new homes per resident than in 2019.",
+    "line": "Overnight stays per resident",
+    "since": 2019,
+    "share": false,
+    "maps": {
+      "netherlands-amsterdam": {
+        "from": 21.299,
+        "to": 23.755
+      },
+      "austria-vienna": {
+        "from": 9.275,
+        "to": 9.905
+      },
+      "france-paris": {
+        "from": 17.558,
+        "to": 20.304
+      },
+      "us-nyc": {
+        "from": 4.654,
+        "to": 4.438
+      },
+      "japan-tokyo": {
+        "from": 5.64,
+        "to": 7.579
+      },
+      "uae-dubai-city": {
+        "from": 9.568,
+        "to": 9.793
+      }
     }
   }
 }
